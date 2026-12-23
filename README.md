@@ -1,8 +1,6 @@
 # OpenAM-08
 
-Clean-room bi-timbral polysynth plugin modeled on the Roland JP-08 (Boutique Jupiter-8) mounted on a rack faceplate with a backlit dot-matrix LCD. It comes pre-loaded with Alan Marcero's JP-08 bank (64 patches, 8 patch presets, and 16 sequencer patterns), requires no proprietary firmware or ROM files, and loads and writes native JP-08 `.PRM` backup files.
-
-Unofficial project: not made, endorsed, or supported by Roland Corporation. Knob curves, envelope times, cutoff range, and VCA curve use decoded JP-08 tables from [enorrmann/roland-plugout-reveng](https://github.com/enorrmann/roland-plugout-reveng) (MIT).
+Clean-room bi-timbral polysynth plugin modeled on the JP-08 (Jupiter-8 architecture) mounted on a rack faceplate with a backlit dot-matrix LCD. It comes pre-loaded with Alan Marcero's JP-08 bank (64 patches, 8 patch presets, and 16 sequencer patterns), requires no proprietary firmware or ROM files, and loads and writes native JP-08 `.PRM` backup files. Knob curves, envelope times, cutoff range, and VCA curve use measured JP-08 tables by Emil Norrmann (MIT).
 
 ![OpenAM-08 front panel](docs/screenshots/preview.png)
 
@@ -15,7 +13,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 ## Features
 
 - Dual-VCO JP-08 voice engine with CROSS MOD, hard SYNC, VCO modulator, HPF, self-oscillating 4-pole VCF (-24 or -12 dB), VCA with 4-step LFO modulation, two ADSRs with ENV-1 polarity, and 6-waveform LFO with DELAY TIME.
-- Two independent parts (UPPER and LOWER) playable in WHOLE, DUAL, or SPLIT mode with 4 to 24 voices, POLY1/POLY2/SOLO/UNISON assign modes, and a dedicated UNISON section (2 to 24 voices, 0 to 50 cents detune, MONO/POLY unison, 0 to 100% stereo spread, and selectable Classic or Analog Unison Models in Extended Settings).
+- Two independent parts (UPPER and LOWER) playable in WHOLE, DUAL, or SPLIT mode with 4 to 24 voices, POLY1/POLY2/SOLO/UNISON assign modes, and a dedicated UNISON section (front-panel `POLY` and `ANALOG` illuminated keys, 2 to 24 voices, 0 to 50 cents detune, MONO/POLY unison, 0 to 100% stereo spread, and `Analog (60% detune)` default Unison Model with `Analog 60%` / `Analog Full` / `Classic` plus right-click `Body` & `Vintage` presets).
 - Onboard arpeggiator, 16-step / 16-pattern sequencer (host sync or internal tempo), JUNO-106 chorus (I, II, I+II), CE-1 chorus, and JP-08 delay.
 - 61-key onscreen keyboard (C2-C7) with `BENDER / MOD` spring-return PITCH wheel and latching MOD wheel synced with the upper C1/C2 touch ribbons and incoming MIDI.
 - Pre-loaded with Alan Marcero's 64-patch JP-08 factory bank, 8 patch presets, and 16 sequencer patterns, plus native `.PRM` and JP-08 backup `.zip` import/export, JP-08 default MIDI CCs, and right-click Lock Param and CC mapping.
@@ -40,4 +38,4 @@ User `.PRM` patches save to and load from `Documents/OpenAM-08/Patches`. Source 
 
 ## License and notice
 
-Released under the Mozilla Public License 2.0 (MPL-2.0), continuing from FAKE5. Bundled UI fonts (`Archivo` and `Michroma`) use the SIL Open Font License 1.1. Roland, JP-08, Jupiter-8, JUNO-106, and CE-1 are trademarks of Roland Corporation and are used only for factual reference.
+Released under the Mozilla Public License 2.0 (MPL-2.0), continuing from FAKE5. Bundled UI fonts (`Archivo` and `Michroma`) use the SIL Open Font License 1.1.
