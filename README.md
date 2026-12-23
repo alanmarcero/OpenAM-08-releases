@@ -12,7 +12,7 @@ All plugins in this collection are in beta. The Windows build is the main releas
 
 ## Features
 
-- Dual-VCO JP-08 voice engine with CROSS MOD, hard SYNC, VCO modulator, HPF, self-oscillating 4-pole VCF (-24 or -12 dB), VCA with 4-step LFO modulation, two ADSRs with ENV-1 polarity, and 6-waveform LFO with DELAY TIME.
+- Dual-VCO JP-08 voice engine with CROSS MOD, hard SYNC, VCO modulator, HPF, self-oscillating 4-pole VCF (-24 or -12 dB), VCA with 4-step LFO modulation and C1 smooth exponential release taper, two ADSRs with ENV-1 polarity, and 6-waveform LFO with DELAY TIME.
 - Two independent parts (UPPER and LOWER) playable in WHOLE, DUAL, or SPLIT mode with 4 to 24 voices, POLY1/POLY2/SOLO/UNISON assign modes, and a dedicated UNISON section (front-panel `POLY` and `ANALOG` illuminated keys, 2 to 24 voices, 0 to 50 cents detune, MONO/POLY unison, 0 to 100% stereo spread, and `Analog (60% detune)` default Unison Model with `Analog 60%` / `Analog Full` / `Classic` plus right-click `Body` & `Vintage` presets).
 - Onboard arpeggiator, 16-step / 16-pattern sequencer (host sync or internal tempo), JUNO-106 chorus (I, II, I+II), CE-1 chorus, and JP-08 delay.
 - 61-key onscreen keyboard (C2-C7) with `BENDER / MOD` spring-return PITCH wheel and latching MOD wheel synced with the upper C1/C2 touch ribbons and incoming MIDI.
