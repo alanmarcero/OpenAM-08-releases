@@ -30,9 +30,9 @@ Install automatically with [OpenVST Manager](https://github.com/alanmarcero/alan
 
 | Platform | Formats | Standard plugin location |
 |---|---|---|
-| Windows | VST3, Standalone | `C:\Program Files\Common Files\VST3\` |
-| macOS | VST3, AU, Standalone | `~/Library/Audio/Plug-Ins/VST3/` and `~/Library/Audio/Plug-Ins/Components/` |
-| Linux | VST3, LV2, Standalone | `~/.vst3/` and `~/.lv2/` |
+| Windows | VST3, CLAP | `C:\Program Files\Common Files\VST3\` and `C:\Program Files\Common Files\CLAP\` |
+
+macOS and Linux builds are not published yet.
 
 User `.PRM` patches save to and load from `Documents/OpenAM-08/Patches`. Source code is available at [alanmarcero/OpenAM-08](https://github.com/alanmarcero/OpenAM-08).
 
